@@ -22,17 +22,17 @@ Existing railway websites show raw train delays in isolation, leaving passengers
 
 ## 2. Solution Overview
 
-Fog Mode transforms multi-train schedules, live/simulated delays, and platform transfer buffers into:
+Fog Mode transforms multi-train schedules, live/simulated delays, and platform transfer buffers into clear, actionable insights:
 
-1. **Unified Create Journey Workflow (`/journeys/new`)**: Combine legs from **10-digit PNR lookup** (with explicit consent & PII stripping), **General Ticket train search** (no PNR required), and **Manual/Demo entry** in a single itinerary.
+1. **Unified Create Journey Workflow (`/journeys/new`)**: Combine legs from **10-digit PNR lookup** (with explicit consent and PII stripping), **General Ticket train search** (no PNR required), and **Manual/Demo entry** in one itinerary.
 2. **Pure Connection Risk Engine**: Deterministic TypeScript math calculates scheduled gap, remaining margin, maximum tolerable delay, risk score (`5–100`), risk level (`SAFE`, `MODERATE`, `HIGH`, `CRITICAL`), and human-readable recommendations.
-3. **Interactive Railway Network Visualization & Visual Simulation (`/simulator` & `/journeys/[id]`)**: Multi-route SVG railway network with animated train markers, clickable train info cards, expandable connection bridges, fog-intensity controls, 8 disruption presets, and Before/After comparison.
-4. **Live Train Tracking & Alternative Connections**: User-initiated Loko API (`lokox.devh.in`) integration for train search, station autocomplete, schedules, live status, and live alternative trains between connecting stations.
-5. **Operations Dashboard & Reporting (`/dashboard`, `/journeys`, `/reports`)**: KPI summaries, risk distribution bar, risk-transition alerts, and honest manual delay reporting with clear confidence labels.
+3. **Interactive Railway Network & Visual Simulation (`/simulator` & `/journeys/[id]`)**: Multi-route SVG railway network with animated train markers, clickable train info cards, expandable connection bridges, fog-intensity controls, 8 disruption presets, and Before/After comparison.
+4. **Live Train Tracking & Alternative Connections**: User-initiated Loko API (`https://lokox.devh.in`) integration for train search, station autocomplete, schedules, live running status, and live alternative trains between connecting stations.
+5. **Operations Dashboard & Delay Reporting (`/dashboard`, `/journeys`, `/reports`)**: KPI summaries, risk distribution bar, risk-transition alerts, and honest manual delay reporting with clear confidence labels.
 
 ---
 
-## 3. Features
+## 3. Key Features
 
 - **Reserved & General Ticket Support**: Works with or without a PNR; never stores raw PNRs or passenger PII (names, age, gender, berth).
 - **Multi-Leg Connection Validation**: Enforces station-chain continuity, chronological order, overnight `+1d` rollovers, and non-negative delays/buffers.
@@ -40,16 +40,19 @@ Fog Mode transforms multi-train schedules, live/simulated delays, and platform t
 - **Visual Fog & Disruption Simulator (`RailwaySimulationCanvas`)**: Controls for fog intensity (`Clear` → `Extreme`), per-train delay overrides, transfer buffer, stoppage duration, route disruption, and connection cancellation.
 - **Live Alternative Route Search**: On-demand `/api/v1/search/route` lookup evaluating alternative trains through the same Connection Risk Engine.
 - **In-App Risk-Transition Notifications**: Alerts only on risk escalation or recovery, suppressing duplicate unchanged states.
-- **Zero-Cost Local Mode + AWS-Ready Backend**: Runs completely locally via `localStorage` and ships with framework-free AWS Lambda, API Gateway, DynamoDB, EventBridge, and SNS handlers.
+- **Local-First Mode + AWS Serverless Backend Code**: Works completely offline/locally via `localStorage`, and includes an AWS SAM backend ready for deployment when approved.
 
 ---
 
 ## 4. Technology Stack
 
-- **Frontend**: Next.js `16.5.3` (App Router, Cache Components, Turbopack), React `19.3.1`, TypeScript (strict), Tailwind CSS `v4`, `lucide-react`
-- **Core Logic & Testing**: Pure TypeScript modules + Node.js native test runner (`node --test`)
-- **Live Railway Data (Client-Initiated)**: Loko Public API (`https://lokox.devh.in`)
-- **AWS Backend Architecture**: AWS Lambda, Amazon API Gateway, Amazon DynamoDB, Amazon EventBridge, Amazon SNS
+| Layer | Technologies |
+|---|---|
+| **Frontend** | Next.js `16.5.3` (App Router, Cache Components, Turbopack), React `19.3.1`, TypeScript (strict), Tailwind CSS `v4`, `lucide-react` |
+| **Core Logic & Testing** | Pure TypeScript modules + Node.js native test runner (`node --test`) |
+| **Live Railway Data (Client-Initiated)** | Loko Public API (`https://lokox.devh.in`) |
+| **AWS Backend (Implemented & SAM-Built Locally)** | AWS Lambda (Node.js 22.x), Amazon API Gateway HTTP API, Amazon DynamoDB, AWS SAM (`template.yaml`), AWS SDK for JavaScript v3 |
+| **Optional Extensions (Code Adapters Included)** | Amazon EventBridge scheduled check & Amazon SNS publisher (not provisioned in `template.yaml`) |
 
 ---
 
@@ -59,23 +62,54 @@ Fog Mode transforms multi-train schedules, live/simulated delays, and platform t
 flowchart LR
   User["Passenger Browser (Next.js App Router)"] --> UnifiedUI["Create Journey / Dashboard / Simulator / Details"]
   UnifiedUI --> RiskEngine["Pure Connection Risk Engine (TypeScript)"]
-  UnifiedUI --> LocalStore["Local Storage Adapters (Journeys, Reports, Alerts)"]
+  UnifiedUI --> LocalStore["Local Storage Mode (Default when NEXT_PUBLIC_API_BASE_URL is empty)"]
   UnifiedUI --> Loko["Loko Public API (User-Initiated Only)"]
-  UnifiedUI -. "Optional NEXT_PUBLIC_API_BASE_URL" .-> APIGW["Amazon API Gateway"]
-  APIGW --> Lambda["AWS Lambda Handlers (Shared Validators & Risk Engine)"]
-  Lambda --> DDB["Amazon DynamoDB (Journeys & DelayReports)"]
-  EB["Amazon EventBridge (Scheduled Saved-Journey Check)"] --> CheckLambda["Scheduled Check Lambda"]
-  CheckLambda --> DDB
-  CheckLambda --> RiskEngine
-  CheckLambda -. "Optional" .-> SNS["Amazon SNS"]
+  UnifiedUI -. "AWS Mode (When NEXT_PUBLIC_API_BASE_URL is set)" .-> APIGW["Amazon API Gateway HTTP API (SAM Template)"]
+  APIGW --> Lambda["AWS Lambda Entrypoint (Shared Validators & Risk Engine)"]
+  Lambda --> DDB["Amazon DynamoDB (Journeys & DelayReports Tables)"]
+  EB["Optional Future Extension: EventBridge + SNS"] -. "Not in template.yaml" .-> DDB
 ```
 
 ---
 
-## 6. Folder Structure
+## 6. Screenshots & Visual Showcase
+
+### Application Overview
+
+![Landing Page](./public/fog_mode_screen_01_annotated.png)
+*Landing page introducing Fog Mode with quick entry points for PNR import, PNR-free train search, delay simulation, and a live Patna → Prayagraj → Delhi connection-risk preview.*
+
+![Operations Dashboard](./public/fog_mode_screen_02_annotated.png)
+*Operations Dashboard displaying saved journey KPIs, safe/at-risk/critical counts, risk distribution bar, and recent delay reports.*
+
+### Journey Planning
+
+![Unified Create Journey](./public/fog_mode_screen_03_annotated.png)
+*Unified Create Journey workspace capturing journey name, travel date, starting station, and final destination in one flow.*
+
+![PNR, Train Search and Manual Entry](./public/fog_mode_screen_04_annotated.png)
+*Inline leg builder supporting 10-digit PNR import, train search without a PNR, and manual entry, paired with added train cards and connection risk badges.*
+
+### Visual Intelligence
+
+![Interactive Railway Network](./public/fog_mode_screen_05_annotated.png)
+*Interactive multi-route SVG railway network showing shared interchange junctions (Prayagraj, Kanpur), animated train markers, and route status legend.*
+
+![Fog Disruption Simulator and Before vs After Comparison](./public/fog_mode_screen_06_annotated.png)
+*Visual Fog Disruption Simulator with fog-intensity presets, per-train delay overrides, Before vs After margin comparison, deterministic insights, and recommended backup route.*
+
+### Delay Reporting
+
+![Manual Delay Reporting](./public/fog_mode_screen_07_annotated.png)
+*Manual Delay Reporting interface for logging passenger or demonstration delay updates with explicit unverified source and confidence labels.*
+
+---
+
+## 7. Folder Structure
 
 ```text
 fog-mode/
+├── public/
 ├── src/
 │   ├── app/
 │   │   ├── api/health/route.ts
@@ -127,13 +161,14 @@ fog-mode/
 ├── .env.example
 ├── next.config.ts
 ├── package.json
+├── template.yaml
 ├── tsconfig.json
 └── README.md
 ```
 
 ---
 
-## 7. Local Setup
+## 8. Local Installation & Setup
 
 ### Prerequisites
 
@@ -150,7 +185,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Open `http://localhost:3000`.
+Open `http://localhost:3000`. When `NEXT_PUBLIC_API_BASE_URL` is empty, Fog Mode runs in `localStorage` mode with zero AWS credentials required.
 
 ### Production Build & Start
 
@@ -161,39 +196,26 @@ npm run start
 
 ---
 
-## 8. Environment Variables
+## 9. AWS Backend Architecture, Deployment & Cost Control (₹0 Policy)
 
-Defined in `.env.example`:
+> **Current Status:** The AWS backend code, DynamoDB SDK adapter, Lambda entrypoint, and SAM template are **implemented and validated/built locally**, and **AWS resources are not yet deployed**. Do not claim live AWS execution until deployed and tested against an AWS account.
 
-| Variable | Default | Purpose |
-|---|---|---|
-| `NEXT_PUBLIC_APP_NAME` | `Fog Mode` | Display name in navbar, metadata, and footer |
-| `NEXT_PUBLIC_API_BASE_URL` | *(empty)* | Optional API Gateway base URL; empty runs in local mode |
-| `NEXT_PUBLIC_LOKO_API_BASE_URL` | `https://lokox.devh.in` | Public Loko API base URL for user-initiated lookups |
-| `DATA_PROVIDER` | `demo` | Default train data provider mode (`demo` or `manual`) |
-| `STORAGE_PROVIDER` | `local` | Persistence mode (`local` or `dynamodb`) |
-| `AWS_REGION` | *(empty)* | AWS region when deploying DynamoDB/Lambda |
-| `DYNAMODB_JOURNEYS_TABLE` | *(empty)* | DynamoDB table name (partition key: `journeyId`) |
-| `DYNAMODB_REPORTS_TABLE` | *(empty)* | DynamoDB table name (PK: `trainNumber`, SK: `reportedAt`) |
-
-Never commit `.env.local` or AWS credentials.
-
----
-
-## 9. AWS Setup, SAM Deployment & Cost Control (₹0 Policy)
-
-Fog Mode runs completely locally when `NEXT_PUBLIC_API_BASE_URL` is empty. When you are ready to deploy the serverless backend to AWS:
-
-### AWS Resources Defined in `template.yaml`
+### Resources Defined in `template.yaml`
 
 1. **`JourneysTable`** (`AWS::DynamoDB::Table`, `PAY_PER_REQUEST`, PK: `journeyId` `S`)
 2. **`DelayReportsTable`** (`AWS::DynamoDB::Table`, `PAY_PER_REQUEST`, PK: `trainNumber` `S`, SK: `reportedAt` `S`)
-3. **`FogModeHttpApi`** (`AWS::Serverless::HttpApi` with CORS configured for `GET, POST, PUT, DELETE, OPTIONS`)
-4. **`FogModeApiFunction`** (`AWS::Serverless::Function`, Node.js 22.x, 256 MB, `esbuild` bundle of `src/infrastructure/aws/lambda/entrypoint.ts`, least-privilege `DynamoDBCrudPolicy` scoped strictly to the two tables)
+3. **`FogModeHttpApi`** (`AWS::Serverless::HttpApi` with CORS for `GET, POST, PUT, DELETE, OPTIONS`)
+4. **`FogModeApiFunction`** (`AWS::Serverless::Function`, Node.js 22.x, 256 MB, `esbuild` bundle of `src/infrastructure/aws/lambda/entrypoint.ts`, least-privilege `DynamoDBCrudPolicy` scoped strictly to `JourneysTable` and `DelayReportsTable`)
 
-No EC2, NAT Gateway, RDS, or always-on servers are used. Live Loko API lookups stay strictly user-initiated from the browser (no EventBridge polling).
+No EC2, NAT Gateway, RDS, or always-on servers are used. Live Loko API lookups remain strictly user-initiated from the browser (no EventBridge background polling of public APIs).
 
-### Exact Deployment Commands (AWS SAM CLI)
+### Optional Extension Adapters (Not Provisioned in `template.yaml`)
+
+- `src/infrastructure/aws/notifications/scheduledCheckHandler.ts` includes optional EventBridge scheduled-check and Amazon SNS publisher adapters for evaluating **saved DynamoDB journeys only**, if added later after confirming cost/credit eligibility.
+
+### Deployment Commands (AWS SAM CLI)
+
+Prerequisites for SAM build/deploy: AWS SAM CLI and `esbuild`.
 
 ```bash
 sam validate --template-file template.yaml
@@ -201,18 +223,20 @@ sam build --template-file template.yaml
 sam deploy --guided --stack-name fog-mode-backend --capabilities CAPABILITY_IAM
 ```
 
-After `sam deploy` completes, copy the `ApiBaseUrl` output into `.env.local`:
+After `sam deploy` finishes, set `ApiBaseUrl` in `.env.local`:
 
 ```env
 NEXT_PUBLIC_API_BASE_URL=https://<api-id>.execute-api.<region>.amazonaws.com
 ```
 
+When `NEXT_PUBLIC_API_BASE_URL` is set, the frontend switches to AWS mode and surfaces API errors explicitly with retry instead of silently falling back to `localStorage`.
+
 ### Billing & Cleanup Considerations
 
 - **AWS Lambda**: Free Tier includes 1M requests and 400,000 GB-seconds/month.
-- **Amazon DynamoDB (`PAY_PER_REQUEST`)**: Zero idle cost; Free Tier covers 25 GB storage (under standard AWS Free Tier terms).
+- **Amazon DynamoDB (`PAY_PER_REQUEST`)**: Zero idle cost; Free Tier covers 25 GB storage under standard AWS Free Tier terms.
 - **Amazon API Gateway HTTP API**: Pay-per-request (Free Tier covers 1M HTTP API calls/month for the first 12 months).
-- Verify your AWS Billing & Cost Management dashboard and credit eligibility before deploying. To tear down all stack resources after demoing:
+- Verify AWS Billing & Cost Management and credit eligibility before deploying. Clean up all provisioned resources after demoing:
 
 ```bash
 sam delete --stack-name fog-mode-backend
@@ -220,75 +244,96 @@ sam delete --stack-name fog-mode-backend
 
 ---
 
-## 10. API Documentation
+## 10. Environment Variables
+
+Defined in `.env.example`:
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `NEXT_PUBLIC_APP_NAME` | `Fog Mode` | Display name in navbar, metadata, and footer |
+| `NEXT_PUBLIC_API_BASE_URL` | *(empty)* | API Gateway HTTP API URL; empty runs in `localStorage` mode |
+| `NEXT_PUBLIC_LOKO_API_BASE_URL` | `https://lokox.devh.in` | Public Loko API base URL for user-initiated lookups |
+| `DATA_PROVIDER` | `demo` | Default train data provider mode (`demo` or `manual`) |
+| `STORAGE_PROVIDER` | `local` | Persistence mode (`local` or `dynamodb`) |
+| `AWS_REGION` | *(empty)* | AWS region when deploying DynamoDB/Lambda |
+| `DYNAMODB_JOURNEYS_TABLE` | *(empty)* | DynamoDB table name (partition key: `journeyId`) |
+| `DYNAMODB_REPORTS_TABLE` | *(empty)* | DynamoDB table name (PK: `trainNumber`, SK: `reportedAt`) |
+
+Never commit `.env.local`, AWS access keys, or secrets.
+
+---
+
+## 11. API Documentation
 
 Implemented in `src/infrastructure/aws/lambda/handlers.ts` and consumed via `src/lib/api/fogModeApiClient.ts`:
 
 | Method | Endpoint | Description | Status Codes |
 |---|---|---|---|
 | `GET` | `/api/health` | Next.js local health check | `200` |
-| `POST` | `/journeys` | Validate & save a multi-leg journey with risk summary | `201`, `400` |
+| `POST` | `/journeys` | Validate and save a multi-leg journey with risk summary | `201`, `400` |
 | `GET` | `/journeys` | List saved journeys with evaluated connection risks | `200` |
 | `GET` | `/journeys/{id}` | Retrieve a single journey and its risk evaluation | `200`, `404` |
 | `PUT` | `/journeys/{id}` | Update and re-validate an existing journey | `200`, `400`, `404` |
 | `DELETE` | `/journeys/{id}` | Delete a saved journey | `204`, `404` |
-| `POST` | `/risk/calculate` | Calculate connection margin & risk from pure engine | `200`, `400` |
+| `POST` | `/risk/calculate` | Calculate connection margin and risk from pure engine | `200`, `400` |
 | `POST` | `/reports` | Submit a `MANUAL` or `DEMO` delay report | `201`, `400` |
 | `GET` | `/reports/{trainNumber}` | Fetch delay reports for a train sorted newest first | `200` |
 
 ---
 
-## 11. Testing Instructions
+## 12. Testing & Verification Instructions
 
-Run the full verification suite:
+Run the local verification suite:
 
 ```bash
 npm run test:unit
-npx next typegen && npx tsc --noEmit
+npx tsc --noEmit
 npm run lint
+npm run build
 ```
 
-Current unit test coverage (`34` tests across `8` suites in `tests/unit/`):
+### Latest Local Verification Results
 
-- `connectionRiskEngine.test.ts` (13 tests): large/small/zero/negative margins, zero/large delays, overnight offsets, invalid times, missing/negative buffers, station mismatch, custom thresholds, single-leg journeys.
-- `lokoProvider.test.ts` (6 tests): Loko train/station/schedule/live-status/route normalization, PII stripping, freshness, `429` rate limit, offline handling.
-- `lambdaHandlers.test.ts` (4 tests): CRUD lifecycle, CORS headers, validation errors, `VERIFIED_EXTERNAL` spoof blocking, sanitized `500` errors.
-- `dynamoAdapters.test.ts` (2 tests): DynamoDB repository CRUD and partition-key queries.
-- `notifications.test.ts` (2 tests): escalation/recovery alerts, duplicate suppression, EventBridge → SNS flow.
-- `reportValidation.test.ts` (2 tests): valid/invalid delay reports.
-- `unifiedJourney.test.ts` (2 tests): mixed PNR + train search + manual legs, mismatch rejection.
-- `railwaySimulation.test.ts` (3 tests): multi-route demo network, deterministic fog/delay propagation, saved-journey mapping.
-
----
-
-## 12. Screenshots
-
-Add screenshots of the Landing Page, Create Journey (`/journeys/new`), Visual Simulator (`/simulator`), and Journey Details Network View (`/journeys/[id]`) before hackathon submission.
+- **Unit tests (`npm run test:unit`)**: **37/37 passed across 9 suites** (`tests/unit/`):
+  - `awsIntegration.test.ts` (3 tests): AWS SDK v3 DynamoDB adapter, Lambda entrypoint env validation, local vs AWS mode, AWS failure handling without silent fallback.
+  - `connectionRiskEngine.test.ts` (13 tests): large/small/zero/negative margins, zero/large delays, overnight offsets, invalid times, missing/negative buffers, station mismatch, custom thresholds, single-leg journeys.
+  - `dynamoAdapters.test.ts` (2 tests): DynamoDB repository CRUD and partition-key queries.
+  - `lambdaHandlers.test.ts` (4 tests): CRUD lifecycle, CORS headers, validation errors, `VERIFIED_EXTERNAL` spoof blocking, sanitized `500` errors.
+  - `lokoProvider.test.ts` (6 tests): Loko train/station/schedule/live-status/route normalization, PII stripping, freshness, `429` rate limit, offline handling.
+  - `notifications.test.ts` (2 tests): escalation/recovery alerts, duplicate suppression, EventBridge → SNS adapter flow.
+  - `railwaySimulation.test.ts` (3 tests): multi-route demo network, deterministic fog/delay propagation, saved-journey mapping.
+  - `reportValidation.test.ts` (2 tests): valid/invalid delay reports.
+  - `unifiedJourney.test.ts` (2 tests): mixed PNR + train search + manual legs, mismatch rejection.
+- **TypeScript (`npx tsc --noEmit`)**: Passed (exit code `0`).
+- **ESLint (`npm run lint`)**: Passed (**0 errors and 0 warnings**).
+- **Next.js production build (`npm run build`)**: Passed (11 routes, 13/13 pages generated).
+- **SAM build (`sam build --template-file template.yaml`)**: Passed locally.
 
 ---
 
 ## 13. Demo Video Outline (< 3 Minutes)
 
 - **0:00–0:20**: Winter fog missed-connection problem (Patna → Prayagraj → Delhi example).
-- **0:20–0:45**: Fog Mode overview & unified Create Journey (PNR, General Ticket search, Manual).
-- **0:45–1:40**: Live interactive Railway Network, Delay Simulator fog presets, Before/After comparison, and live alternative connections.
-- **1:40–2:25**: AWS architecture (Lambda, API Gateway, DynamoDB repositories, EventBridge/SNS risk-transition handler).
-- **2:25–2:55**: Privacy guarantees (zero raw PNR storage) & impact summary.
+- **0:20–0:45**: Fog Mode overview and unified Create Journey (PNR, General Ticket search, Manual).
+- **0:45–1:40**: Interactive Railway Network, Fog Disruption Simulator presets, Before/After comparison, and live alternative connections.
+- **1:40–2:25**: AWS serverless backend architecture (`template.yaml`, Lambda entrypoint, API Gateway HTTP API, DynamoDB tables).
+- **2:25–2:55**: Privacy guarantees (zero raw PNR storage) and impact summary.
 
 ---
 
-## 14. Limitations
+## 14. Limitations & Future Improvements
 
-- **No Official Indian Railways API**: Live train status, schedules, and PNR lookups rely on the third-party Loko API (`lokox.devh.in`) and are labelled `Third-Party Live` (not official railway data).
-- **PNR Payload**: PNR lookup follows Loko's documented `/api/v1/pnr-details` schema and requires live verification with a real 10-digit PNR.
+### Limitations
+
+- **No Official Indian Railways API**: Live train status, schedules, and PNR lookups rely on the third-party Loko API (`https://lokox.devh.in`) and are labelled `Third-Party Live` (not official railway data).
+- **PNR Lookup**: PNR lookup follows Loko's documented `/api/v1/pnr-details` schema and requires live verification with a real 10-digit PNR.
 - **Risk Thresholds**: `SAFE` (`>= 20m`), `MODERATE` (`10–19m`), `HIGH` (`0–9m`), and `CRITICAL` (`< 0m`) are application-defined heuristics, not official railway safety standards.
 - **No Auto-Polling**: Live status refreshes are strictly user-initiated to respect Loko's public rate limits and terms.
+- **AWS Stack Status**: The SAM backend has been validated and built locally, and awaits explicit deployment to an AWS account.
 
----
-
-## 15. Future Improvements
+### Future Improvements
 
 - Direct integration with an authorized railway partner API for verified real-time feeds.
 - Multi-leg route discovery combining connecting trains automatically across junctions.
 - User authentication (Amazon Cognito) and cross-device sync via deployed API Gateway + DynamoDB.
-- Opt-in SMS/email alerts via Amazon SNS once cost eligibility is configured.
+- Opt-in notifications via Amazon EventBridge + Amazon SNS once deployed and cost-verified.

@@ -1,0 +1,1132 @@
+
+> fog-mode@0.1.0 lint
+> eslint
+
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\Asus\Desktop\fog-mode\.aws-sam\build\FogModeApiFunction\entrypoint.js as it exceeds the max of 500KB.
+
+C:\Users\Asus\Desktop\fog-mode\.aws-sam\build\FogModeApiFunction\entrypoint.js
+   1:526     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:800     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:1577    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:1685    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:2204    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:4388    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:4457    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:4526    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:4591    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:5090    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:5195    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:5300    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:5660    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:6051    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:6794    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:7021    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:7494    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:7990    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:8529    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:9049    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:9521    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:9606    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:9719    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:9875    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:11199   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:11230   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:11363   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:11584   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:11694   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:11924   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:12101   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:12164   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:12296   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:12478   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   1:12709   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:13      warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:103     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:788     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:882     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:1354    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:1548    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:1766    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:1966    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:2191    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:2289    warning  's' is defined but never used                                          @typescript-eslint/no-unused-vars
+   2:2588    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:2813    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:3060    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:3141    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:3379    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:7336    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:7439    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:8041    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:8258    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:8307    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:8415    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:8597    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:8791    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:8864    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:9307    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:10605   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:10760   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:11509   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:12585   error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+   2:12701   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:13794   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:13928   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:14106   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:14261   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:15343   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:15491   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:16369   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:16382   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:16475   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:16622   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:16929   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:17134   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:17208   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:17392   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:17571   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:17840   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:18041   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:18149   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:18349   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:18401   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:18617   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:18729   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:18792   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:19098   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:20689   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:21073   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:21872   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:22254   warning  'u' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+   2:22773   warning  'e' is defined but never used                                          @typescript-eslint/no-unused-vars
+   2:22834   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   2:23043   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:86      warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:216     warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+   9:363     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:638     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:1130    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:1522    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:1667    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:2025    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:2040    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:2646    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:2735    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:2738    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+   9:2760    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+   9:3067    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:3159    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:3162    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+   9:3188    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+   9:3363    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+   9:3396    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:3552    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:3891    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+   9:3917    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:4024    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+   9:4050    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:4174    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:4389    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:4471    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:4751    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:4875    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:4878    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+   9:5045    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+   9:5096    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:5188    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:5243    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:5500    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:5706    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:5877    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:7039    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:7352    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:7671    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:8974    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:9306    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:10107   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:10124   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:10163   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:10299   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:10428   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:10470   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:10550   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:10794   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:13023   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:13207   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:15451   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:15819   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:15874   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:16532   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:17555   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:18432   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:18530   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:18921   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:19243   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:19546   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:19795   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:21660   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:21956   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:22324   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:24196   warning  'r' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+   9:24326   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+   9:26348   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:410     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:534     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:822     warning  'r' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  11:1274    warning  'r' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  11:2132    warning  'r' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  11:2273    warning  'r' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  11:2414    warning  'r' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  11:4910    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:5820    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:6214    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:7034    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:7394    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:7600    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:7624    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:7932    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:8783    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:8853    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:8918    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:8921    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  11:9696    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  11:9773    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:13      warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:103     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:509     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:1093    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:1397    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:1659    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:3053    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:4231    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:4457    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:4586    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:4672    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:4789    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:5200    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:5952    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:6150    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:6699    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:7418    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:7852    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:8061    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:8133    error    Component definition is missing display name                           react/display-name
+  12:9841    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:10168   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:10440   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:11398   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:12147   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:12854   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:13682   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:15475   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:15803   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:15871   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:16205   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  12:16296   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:16605   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  12:16974   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:17366   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:17804   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:17946   warning  'e' is defined but never used                                          @typescript-eslint/no-unused-vars
+  12:17984   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:18254   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:18516   warning  'Abe' is assigned a value but never used                               @typescript-eslint/no-unused-vars
+  12:18542   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:18731   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:19102   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:19294   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:19866   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:20395   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:20649   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:20706   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:20918   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:21120   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:22140   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:22333   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  12:22389   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  12:22449   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  15:57      warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  17:392     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  20:24      warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  22:64      error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  22:482     error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  22:520     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  22:577     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  22:614     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  22:948     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  22:1645    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:760     error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  23:798     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:865     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:892     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:1046    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:1107    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  23:1145    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:2236    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  23:4099    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  23:4301    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:4785    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:6536    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:6662    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:6865    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:7153    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:7944    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:8143    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  23:8221    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:8339    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  23:8363    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:8558    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:8585    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:8899    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:8916    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:9080    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:9213    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:9273    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:9306    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:9399    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:9596    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:9958    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:10007   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:10191   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:10778   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  23:10810   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:11032   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:11640   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  23:11667   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:11768   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:11970   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:12074   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:12103   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:12434   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:12779   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:13108   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:13176   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:13315   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:14185   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:14225   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:15199   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:15536   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:15841   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  23:15869   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:15975   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:16118   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:16479   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:16662   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:17278   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:17435   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:18677   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:19046   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:19750   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:20080   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:20866   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:20922   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:20978   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:21054   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:21127   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:21189   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:21273   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:21504   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:21759   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:22787   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:22921   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:24351   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:24638   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:25044   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:25361   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:25455   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:25528   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:25819   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:26472   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:26552   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:26942   error    The array literal notation [] is preferable                            @typescript-eslint/no-array-constructor
+  23:27113   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:27171   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  23:27199   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:27577   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:28387   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:30272   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:30461   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:31025   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:31298   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:31897   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:32292   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:32581   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:33539   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:33769   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:33968   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:34299   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:34519   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:35363   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:36651   warning  'e' is defined but never used                                          @typescript-eslint/no-unused-vars
+  23:36653   warning  'r' is defined but never used                                          @typescript-eslint/no-unused-vars
+  23:36655   warning  'n' is defined but never used                                          @typescript-eslint/no-unused-vars
+  23:36657   warning  'o' is defined but never used                                          @typescript-eslint/no-unused-vars
+  23:36659   warning  's' is defined but never used                                          @typescript-eslint/no-unused-vars
+  23:37262   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:37341   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:38131   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:38273   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:38482   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:38809   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:39050   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:40229   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:40259   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:40648   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:40781   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:40910   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:41914   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:42038   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:42558   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:42770   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:42940   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:43178   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:44221   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:44980   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:46120   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:46206   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:47051   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:47791   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:48181   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:48677   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:48743   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:49055   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:49624   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:49727   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:50078   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:50374   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:51079   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:51213   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:51403   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:51742   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:51973   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:52037   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:53232   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:53327   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:53664   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:54597   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:54993   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:55999   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:56744   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:57714   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:57802   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:57836   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:57988   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:58007   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:58069   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:58264   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:58583   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:59922   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:60330   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:60639   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:60796   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:60848   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:61071   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:61265   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:61659   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:61774   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:61935   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:61988   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:62149   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:62472   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:62491   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:62572   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:62652   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:62823   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:63282   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:63391   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:63486   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:63540   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:63700   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:64616   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:65092   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:65252   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:65329   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:65435   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:65546   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:65716   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:65871   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:66011   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:66390   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:66488   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:66579   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:66665   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:66771   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:67005   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:67140   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:67253   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:67347   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:67515   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:67939   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:68539   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:68706   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:68835   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:69214   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:69486   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:69822   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:69838   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:69900   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:70114   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:70322   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:71301   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:71335   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:71455   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:72379   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:72414   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:72794   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:73011   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:73115   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:73252   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:73394   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:73551   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:73727   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:74205   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:74872   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:75091   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:76659   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:76836   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:76958   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:77342   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:77718   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:77770   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:78421   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:79327   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:79415   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:79631   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:79733   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:80179   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:80352   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:80397   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:80464   warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  23:80602   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:80657   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  23:81427   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:45      warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:414     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:820     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:823     warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  24:843     warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  24:845     warning  'e' is defined but never used                                          @typescript-eslint/no-unused-vars
+  24:855     warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  24:1255    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:1934    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:2221    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:2497    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:2618    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:3486    warning  'n' is defined but never used                                          @typescript-eslint/no-unused-vars
+  24:3707    warning  'r' is defined but never used                                          @typescript-eslint/no-unused-vars
+  24:3709    warning  'n' is defined but never used                                          @typescript-eslint/no-unused-vars
+  24:3785    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:4014    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:4030    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:5344    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:10330   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:10763   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:10825   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:10828   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  24:10984   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:11825   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:12742   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:12822   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:13318   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:13639   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:13707   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:14682   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:15285   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:15628   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:16312   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:16908   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:17061   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:17406   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:17670   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:18123   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:18482   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:19144   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:19386   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:19445   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:19507   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:19654   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:20737   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:21638   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:22117   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:22385   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:22939   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:23170   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:23270   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:23712   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:24179   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:24697   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:24980   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:25906   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:26168   warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  24:27587   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:28381   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:28554   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:28730   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:28844   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:29193   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:29939   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:29942   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  24:30175   error    Component definition is missing display name                           react/display-name
+  24:30247   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:30250   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  24:30272   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  24:30311   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:30480   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:30705   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:31047   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:31659   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:37521   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:38446   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:60543   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:61275   error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  24:62006   error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  24:62609   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:62733   error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  24:63310   error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  24:63837   error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  24:63911   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:64386   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:64568   error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  24:65342   error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  24:65418   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:66326   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:67430   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:68332   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:70330   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:70388   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:70583   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:71554   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:71589   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:72256   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:72294   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:73121   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:73431   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:74057   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:74446   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:74671   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:75037   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:75075   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:76105   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:76740   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:77004   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:77325   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:79057   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:79372   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:79660   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:80364   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:80514   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:81449   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:81839   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:82314   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:82483   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:83206   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:83386   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:83907   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:84674   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:85142   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:85433   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:86351   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:86917   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:87106   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:87491   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:89261   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:89305   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  24:89834   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  34:96      warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  34:953     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  34:1185    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  34:1867    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  34:2053    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  34:2895    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:1119    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:1212    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:3280    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:3342    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:3388    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:3564    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:4192    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:4623    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:5069    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:5657    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:6621    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  35:7192    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:7209    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:7320    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:7435    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:7573    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:7617    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:9223    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:9311    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  35:9569    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:210     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:297     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:2920    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  36:2956    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  36:2982    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  36:3595    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:3808    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:3883    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:4217    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:4240    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:4435    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:5026    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:5081    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:5387    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:5518    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:5539    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:5587    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:5632    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  36:5791    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:162     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:283     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:404     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:659     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:748     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:778     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:925     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:1329    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:1401    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:1719    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:1886    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:2026    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:2151    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:2209    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:2401    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:2505    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:2584    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:3071    error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  38:3493    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:3647    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:3967    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:4019    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:4411    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:4523    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:4669    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:5101    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:5768    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:6531    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:6617    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:6725    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:7242    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:7606    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:7981    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:8009    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:8468    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:8519    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:8766    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:8895    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:9102    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:9218    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:9574    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:9799    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:9891    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  38:10347   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  42:256     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:285     warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  43:370     warning  'r' is defined but never used                                          @typescript-eslint/no-unused-vars
+  43:518     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:720     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:5087    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:5264    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:5339    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:5633    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:5678    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:6196    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:6431    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:6543    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:6735    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:6804    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:6951    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:7095    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:7194    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:7240    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:7453    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:7501    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:7609    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:7625    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:7666    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:7828    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:7865    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:7925    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:7979    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:8062    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:8174    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:8416    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:8524    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:8572    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:8692    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:8825    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:8865    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:8926    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:9024    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:9133    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:9236    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:9446    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:9503    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:9628    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:9728    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:9846    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:10035   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:10145   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:10186   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:10252   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:10322   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:10430   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:10565   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:10681   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:10718   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:10819   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:11050   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:12061   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:12094   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:12146   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:12251   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:12350   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:12389   warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  43:12787   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:13389   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:13518   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:13702   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:13751   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:14217   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:14280   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:14313   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:14365   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:15103   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:15467   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:15545   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:17296   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:17407   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:17472   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:17688   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:17797   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:18685   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:18999   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:19109   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:19218   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:20225   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:20905   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:20996   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:21136   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:21171   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:21488   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:21579   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:21629   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:21991   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:22287   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:22897   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:23350   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:24128   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:24632   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:25885   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:26125   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:26371   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:26628   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:27568   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:27864   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:28520   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:29320   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:29741   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:29765   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:29839   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:29985   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  43:30292   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  44:37      error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  44:104     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  44:153     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  44:211     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  44:454     error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  44:556     error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  44:724     error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  45:49      error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  45:171     error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  47:73      warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  47:570     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  48:61      warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:60      warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:223     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:351     error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  49:939     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:1003    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:1504    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:1581    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:2493    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:2677    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:2784    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:2934    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:3594    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:3634    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:3737    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:3931    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:4081    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:4167    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:4530    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:4795    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:5108    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:5539    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:5817    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:6420    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:6646    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:6899    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:7016    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:7237    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:7658    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:7813    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:8330    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:9382    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:9720    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:10348   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:10633   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:11836   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:12233   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:12934   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:13004   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:13080   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:13118   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:13595   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:13661   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:13935   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:13974   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:14137   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:14596   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:15431   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:15685   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:16156   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:16563   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:17093   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:17161   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:18156   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:18679   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:19895   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:21301   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:21602   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:21707   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:21881   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:22248   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:22586   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:22920   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:23254   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:23585   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:23926   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:24279   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:24601   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:24939   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:25291   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:25684   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:26607   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:27412   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:29622   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:29770   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:30384   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:30493   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:31071   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:31130   warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  49:31132   warning  'e' is defined but never used                                          @typescript-eslint/no-unused-vars
+  49:31134   warning  'r' is defined but never used                                          @typescript-eslint/no-unused-vars
+  49:31136   warning  'n' is defined but never used                                          @typescript-eslint/no-unused-vars
+  49:31254   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:31356   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:32985   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  49:34921   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:35087   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:35357   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:35526   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:36478   warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  49:36563   warning  'r' is defined but never used                                          @typescript-eslint/no-unused-vars
+  49:36711   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:36920   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:37349   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:38785   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:39078   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:39162   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:39305   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:39555   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:39805   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:40048   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:40317   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:41049   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:41327   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:43511   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:43659   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:44273   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:44382   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:44960   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  49:45014   warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  49:45016   warning  'e' is defined but never used                                          @typescript-eslint/no-unused-vars
+  49:45018   warning  'r' is defined but never used                                          @typescript-eslint/no-unused-vars
+  49:45020   warning  'n' is defined but never used                                          @typescript-eslint/no-unused-vars
+  49:45145   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:986     warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:2310    error    Unexpected aliasing of 'this' to local variable                        @typescript-eslint/no-this-alias
+  50:2945    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:6343    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:8547    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:9068    warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  50:9177    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:9594    warning  'r' is defined but never used                                          @typescript-eslint/no-unused-vars
+  50:9752    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:9899    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:10442   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:10869   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:11467   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:11563   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:11702   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:11964   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:12237   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:12504   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:12756   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:13006   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:13266   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:13546   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:14022   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:15823   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:16644   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:20194   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:20342   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:20956   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:21065   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:21675   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:21745   warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  50:21747   warning  'e' is defined but never used                                          @typescript-eslint/no-unused-vars
+  50:21749   warning  'r' is defined but never used                                          @typescript-eslint/no-unused-vars
+  50:21751   warning  'n' is defined but never used                                          @typescript-eslint/no-unused-vars
+  50:21962   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:22145   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:24542   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:26318   warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  50:26403   warning  'r' is defined but never used                                          @typescript-eslint/no-unused-vars
+  50:26551   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:26759   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:27202   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:30022   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:30356   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:30440   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:30588   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:30860   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:31128   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:31391   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:31728   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:32716   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:33013   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:35580   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:35728   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:36342   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:36451   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:37032   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:37190   warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  50:37192   warning  'e' is defined but never used                                          @typescript-eslint/no-unused-vars
+  50:37194   warning  'r' is defined but never used                                          @typescript-eslint/no-unused-vars
+  50:37196   warning  'n' is defined but never used                                          @typescript-eslint/no-unused-vars
+  50:37413   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:39429   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  50:39466   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  50:39498   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  50:39538   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  50:39658   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:42509   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:44564   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:46530   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  50:46575   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  50:47024   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:48280   error    A `require()` style import is forbidden                                @typescript-eslint/no-require-imports
+  50:52646   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:55998   warning  'a' is defined but never used                                          @typescript-eslint/no-unused-vars
+  50:56507   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:56607   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:57525   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  50:57602   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:2246    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:2360    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:2574    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:2721    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:3140    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:3680    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:3821    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:3858    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:4022    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:4199    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:4420    warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:7701    warning  'r' is defined but never used                                          @typescript-eslint/no-unused-vars
+  58:9862    warning  't' is defined but never used                                          @typescript-eslint/no-unused-vars
+  58:9864    warning  'e' is defined but never used                                          @typescript-eslint/no-unused-vars
+  58:9866    warning  'r' is defined but never used                                          @typescript-eslint/no-unused-vars
+  58:9868    warning  'n' is defined but never used                                          @typescript-eslint/no-unused-vars
+  58:10000   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:10192   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:10439   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:10681   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:10939   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:11239   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:11538   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:11860   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:12172   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:12458   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:12757   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:13044   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:13306   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:13547   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:13791   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:14060   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:14318   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:14577   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:14832   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:15082   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:15342   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:15597   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:15845   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:16128   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:16436   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:16716   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:16972   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:17257   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:17523   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:17781   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:18043   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:18309   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:18567   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:18816   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:19086   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:19399   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:64141   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:64647   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:64854   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:94350   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:94884   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:96982   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:97132   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:99669   warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:100123  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:100244  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:100737  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:101137  warning  's' is defined but never used                                          @typescript-eslint/no-unused-vars
+  58:101588  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:102041  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:102620  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:103226  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:103785  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:104841  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:105554  warning  'SFe' is assigned a value but never used                               @typescript-eslint/no-unused-vars
+  58:105624  warning  'TFe' is assigned a value but never used                               @typescript-eslint/no-unused-vars
+  58:106006  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:106307  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:110013  warning  'y2e' is assigned a value but never used                               @typescript-eslint/no-unused-vars
+  58:113467  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:115059  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:117028  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:117164  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:118931  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:120151  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:120357  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:120534  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:121007  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:121153  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:121197  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:121314  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:121521  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:121748  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:121828  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+  58:129707  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+
+✖ 1121 problems (62 errors, 1059 warnings)
+  1 error and 0 warnings potentially fixable with the `--fix` option.
+

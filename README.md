@@ -4,7 +4,7 @@
 
 Built for **Winter Hacks – Bharat Builds Tour** (WeMakeDevs × AWS Builder Center).
 
-Fog Mode helps railway passengers travelling on multi-leg itineraries avoid missed connections during winter fog disruptions—whether they hold a reserved 10-digit PNR, an unreserved general ticket, or a manually planned schedule.
+Fog Mode helps railway passengers travelling on multi-leg itineraries identify and assess connection risks during winter fog disruptions—whether they hold a reserved 10-digit PNR, an unreserved general ticket, or a manually planned schedule.
 
 ---
 
@@ -40,7 +40,7 @@ Fog Mode transforms multi-train schedules, live/simulated delays, and platform t
 - **Visual Fog & Disruption Simulator (`RailwaySimulationCanvas`)**: Controls for fog intensity (`Clear` → `Extreme`), per-train delay overrides, transfer buffer, stoppage duration, route disruption, and connection cancellation.
 - **Live Alternative Route Search**: On-demand `/api/v1/search/route` lookup evaluating alternative trains through the same Connection Risk Engine.
 - **In-App Risk-Transition Notifications**: Alerts only on risk escalation or recovery, suppressing duplicate unchanged states.
-- **Local-First Mode + AWS Serverless Backend Code**: Works completely offline/locally via `localStorage`, and includes an AWS SAM backend ready for deployment when approved.
+- **Local-First Mode + Deployed AWS Serverless Backend**: Works completely offline/locally via `localStorage`, and can use the deployed AWS backend when `NEXT_PUBLIC_API_BASE_URL` is configured.
 
 ---
 
@@ -51,7 +51,7 @@ Fog Mode transforms multi-train schedules, live/simulated delays, and platform t
 | **Frontend** | Next.js `16.5.3` (App Router, Cache Components, Turbopack), React `19.3.1`, TypeScript (strict), Tailwind CSS `v4`, `lucide-react` |
 | **Core Logic & Testing** | Pure TypeScript modules + Node.js native test runner (`node --test`) |
 | **Live Railway Data (Client-Initiated)** | Loko Public API (`https://lokox.devh.in`) |
-| **AWS Backend (Implemented & SAM-Built Locally)** | AWS Lambda (Node.js 22.x), Amazon API Gateway HTTP API, Amazon DynamoDB, AWS SAM (`template.yaml`), AWS SDK for JavaScript v3 |
+| **AWS Backend (Deployed & Verified)** | AWS Lambda (Node.js 22.x), Amazon API Gateway HTTP API, Amazon DynamoDB, AWS SAM (`template.yaml`), AWS SDK for JavaScript v3 |
 | **Optional Extensions (Code Adapters Included)** | Amazon EventBridge scheduled check & Amazon SNS publisher (not provisioned in `template.yaml`) |
 
 ---
@@ -198,7 +198,13 @@ npm run start
 
 ## 9. AWS Backend Architecture, Deployment & Cost Control (₹0 Policy)
 
-> **Current Status:** The AWS backend code, DynamoDB SDK adapter, Lambda entrypoint, and SAM template are **implemented and validated/built locally**, and **AWS resources are not yet deployed**. Do not claim live AWS execution until deployed and tested against an AWS account.
+> **Current Status:** The AWS backend is **successfully deployed and verified** in `ap-south-1`. The deployed stack is `fog-mode`. API Gateway successfully invokes the Lambda backend, and the Lambda backend reads and writes journey data in DynamoDB. The deployed API base URL is `https://5z8g8494s2.execute-api.ap-south-1.amazonaws.com`.
+
+- **CloudFormation stack:** `fog-mode`
+- **AWS region:** `ap-south-1`
+- **API Gateway base URL:** `https://5z8g8494s2.execute-api.ap-south-1.amazonaws.com`
+- **DynamoDB tables:** `fog-mode-journeys` and `fog-mode-delay-reports`
+- **Verification:** `GET /journeys` returned HTTP `200 OK` and successfully retrieved the saved journey record.
 
 ### Resources Defined in `template.yaml`
 
@@ -220,13 +226,13 @@ Prerequisites for SAM build/deploy: AWS SAM CLI and `esbuild`.
 ```bash
 sam validate --template-file template.yaml
 sam build --template-file template.yaml
-sam deploy --guided --stack-name fog-mode-backend --capabilities CAPABILITY_IAM
+sam deploy --guided --stack-name fog-mode --capabilities CAPABILITY_NAMED_IAM CAPABILITY_AUTO_EXPAND
 ```
 
-After `sam deploy` finishes, set `ApiBaseUrl` in `.env.local`:
+After deployment, set the deployed API base URL in `.env.local`:
 
 ```env
-NEXT_PUBLIC_API_BASE_URL=https://<api-id>.execute-api.<region>.amazonaws.com
+NEXT_PUBLIC_API_BASE_URL=https://5z8g8494s2.execute-api.ap-south-1.amazonaws.com
 ```
 
 When `NEXT_PUBLIC_API_BASE_URL` is set, the frontend switches to AWS mode and surfaces API errors explicitly with retry instead of silently falling back to `localStorage`.
@@ -239,7 +245,7 @@ When `NEXT_PUBLIC_API_BASE_URL` is set, the frontend switches to AWS mode and su
 - Verify AWS Billing & Cost Management and credit eligibility before deploying. Clean up all provisioned resources after demoing:
 
 ```bash
-sam delete --stack-name fog-mode-backend
+sam delete --stack-name fog-mode --region ap-south-1
 ```
 
 ---
@@ -313,11 +319,13 @@ npm run build
 
 ## 13. Demo Video Outline (< 3 Minutes)
 
-- **0:00–0:20**: Winter fog missed-connection problem (Patna → Prayagraj → Delhi example).
-- **0:20–0:45**: Fog Mode overview and unified Create Journey (PNR, General Ticket search, Manual).
-- **0:45–1:40**: Interactive Railway Network, Fog Disruption Simulator presets, Before/After comparison, and live alternative connections.
-- **1:40–2:25**: AWS serverless backend architecture (`template.yaml`, Lambda entrypoint, API Gateway HTTP API, DynamoDB tables).
-- **2:25–2:55**: Privacy guarantees (zero raw PNR storage) and impact summary.
+- **0:00–0:25**: Winter fog problem, passenger impact, and missed railway connections.
+- **0:25–0:55**: Fog Mode overview and the three journey creation methods: PNR Import, General Ticket train search, and Manual/Demo entry.
+- **0:55–1:30**: Demonstrate a multi-state journey: Nagar Untari (Jharkhand) → Ranchi → Patna (Bihar) → Varanasi (Uttar Pradesh) → New Delhi.
+- **1:30–2:00**: Interactive Railway Network and connection risk analysis.
+- **2:00–2:25**: Fog Disruption Simulator, delay overrides, Before/After comparison, and alternative connections.
+- **2:25–2:45**: AWS architecture and proof of deployed API and DynamoDB persistence.
+- **2:45–3:00**: PNR privacy approach, passenger impact, and closing message.
 
 ---
 
@@ -329,7 +337,7 @@ npm run build
 - **PNR Lookup**: PNR lookup follows Loko's documented `/api/v1/pnr-details` schema and requires live verification with a real 10-digit PNR.
 - **Risk Thresholds**: `SAFE` (`>= 20m`), `MODERATE` (`10–19m`), `HIGH` (`0–9m`), and `CRITICAL` (`< 0m`) are application-defined heuristics, not official railway safety standards.
 - **No Auto-Polling**: Live status refreshes are strictly user-initiated to respect Loko's public rate limits and terms.
-- **AWS Stack Status**: The SAM backend has been validated and built locally, and awaits explicit deployment to an AWS account.
+- **AWS Stack Status**: The SAM backend is deployed as the `fog-mode` stack in `ap-south-1`. The API has been verified with a successful `GET /journeys` response, and saved journey data is returned from DynamoDB.
 
 ### Future Improvements
 

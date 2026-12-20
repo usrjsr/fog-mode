@@ -314,22 +314,10 @@ npm run build
 - **ESLint (`npm run lint`)**: Passed (**0 errors and 0 warnings**).
 - **Next.js production build (`npm run build`)**: Passed (11 routes, 13/13 pages generated).
 - **SAM build (`sam build --template-file template.yaml`)**: Passed locally.
-
+  
 ---
 
-## 13. Demo Video Outline (< 3 Minutes)
-
-- **0:00–0:25**: Winter fog problem, passenger impact, and missed railway connections.
-- **0:25–0:55**: Fog Mode overview and the three journey creation methods: PNR Import, General Ticket train search, and Manual/Demo entry.
-- **0:55–1:30**: Demonstrate a multi-state journey: Nagar Untari (Jharkhand) → Ranchi → Patna (Bihar) → Varanasi (Uttar Pradesh) → New Delhi.
-- **1:30–2:00**: Interactive Railway Network and connection risk analysis.
-- **2:00–2:25**: Fog Disruption Simulator, delay overrides, Before/After comparison, and alternative connections.
-- **2:25–2:45**: AWS architecture and proof of deployed API and DynamoDB persistence.
-- **2:45–3:00**: PNR privacy approach, passenger impact, and closing message.
-
----
-
-## 14. Limitations & Future Improvements
+## 13. Limitations & Future Improvements
 
 ### Limitations
 

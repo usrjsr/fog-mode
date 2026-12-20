@@ -27,9 +27,6 @@ export default function DashboardPage() {
               railway itineraries.
             </p>
           </div>
-          <Badge variant="neutral" className="w-fit shrink-0">
-            Local Storage Mode
-          </Badge>
         </div>
 
         <DashboardClient />
